@@ -1,5 +1,5 @@
 param(
-  [ValidateSet('all', 'gogcli', 'outlook', 'onedrive', 'd2l', 'whatsapp', 'humanizer', 'personal-writing-style', 'paper-fetch', 'academic-research', 'notebooklm', 'ytfetcher', 'tubescrape', 'hyperframes', 'superpowers')]
+  [ValidateSet('all', 'gogcli', 'outlook', 'onedrive', 'd2l', 'whatsapp', 'humanizer', 'writing-style', 'personal-writing-style', 'paper-fetch', 'academic-research', 'notebooklm', 'ytfetcher', 'tubescrape', 'hyperframes', 'superpowers')]
   [string] $Tool = 'all',
 
   [string] $InstallRoot = (Join-Path $HOME '.ai-assistant-tools'),
@@ -264,20 +264,29 @@ function Install-Humanizer {
   Write-Host 'Installed humanizer Codex skill.'
 }
 
-function Install-PersonalWritingStyle {
-  Install-Skill 'personal-writing-style' 'personal-writing-style'
-  Install-HermesSkill 'personal-writing-style' 'personal-writing-style'
+function Install-WritingStyle {
+  $old = Join-Path $HOME '.codex\skills\personal-writing-style'
+  if (Test-Path $old) { Remove-Item -Recurse -Force $old; Write-Host 'Removed the old personal-writing-style skill.' }
+  if ($HermesSkills) {
+    $oldHermes = Join-Path $HermesSkills 'personal-writing-style'
+    if (Test-Path $oldHermes) { Remove-Item -Recurse -Force $oldHermes }
+  }
+  Install-Skill 'writing-style' 'writing-style'
+  Install-HermesSkill 'writing-style' 'writing-style'
   @(
     'anti-slop-audit.md',
+    'comment-ledger.md',
+    'critic-loop.md',
     'evidence-ledger.md',
+    'guides-and-ui-copy.md',
     'review-workflow.md',
     'scientific-writing.md',
     'voice-evidence.md'
   ) | ForEach-Object {
-    Install-SkillReference 'personal-writing-style' 'personal-writing-style' $_
-    Install-HermesSkillReference 'personal-writing-style' 'personal-writing-style' $_
+    Install-SkillReference 'writing-style' 'writing-style' $_
+    Install-HermesSkillReference 'writing-style' 'writing-style' $_
   }
-  Write-Host 'Installed personal-writing-style Codex skill.'
+  Write-Host 'Installed writing-style Codex skill.'
 }
 
 function Install-AcademicResearch {
@@ -469,7 +478,7 @@ function Install-TubeScrape {
 }
 
 $selected = if ($Tool -eq 'all') {
-  @('gogcli', 'outlook', 'onedrive', 'd2l', 'whatsapp', 'humanizer', 'personal-writing-style', 'paper-fetch', 'academic-research', 'notebooklm', 'ytfetcher', 'tubescrape', 'hyperframes', 'superpowers')
+  @('gogcli', 'outlook', 'onedrive', 'd2l', 'whatsapp', 'humanizer', 'writing-style', 'paper-fetch', 'academic-research', 'notebooklm', 'ytfetcher', 'tubescrape', 'hyperframes', 'superpowers')
 } else {
   @($Tool)
 }
@@ -482,7 +491,8 @@ foreach ($item in $selected) {
     'gogcli' { Install-GogCli }
     'whatsapp' { Install-WhatsApp }
     'humanizer' { Install-Humanizer }
-    'personal-writing-style' { Install-PersonalWritingStyle }
+    'writing-style' { Install-WritingStyle }
+    'personal-writing-style' { Install-WritingStyle }
     'paper-fetch' { Install-PaperFetch; Ensure-GlobalAgentsNote }
     'academic-research' { Install-AcademicResearch }
     'notebooklm' { Install-NotebookLM }

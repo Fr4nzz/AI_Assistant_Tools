@@ -1,6 +1,6 @@
 # Comment ledger
 
-The user left more than a hundred bracketed comments on several versions of a report. This file distils the style comments into rules, gives before and after pairs, and records where a writer pushed back. Use it to calibrate a draft, to check a revision, or to write comments the way the user would (see [critic-loop.md](critic-loop.md)).
+The user left several hundred bracketed comments on many versions of a report and a thesis. This file distils the style comments into rules, gives before and after pairs, and records where a writer pushed back. Use it to calibrate a draft, to check a revision, or to write comments the way the user would (see [critic-loop.md](critic-loop.md)).
 
 The original report contains unpublished work, so this public copy paraphrases the comments and replaces every example and every incident with an invented one that makes the same point. The sentences, numbers, places, tools and events below are fictional. The rules and their evidence strength are unchanged.
 
@@ -25,28 +25,36 @@ The comments are short questions more often than orders: "what do you mean by �
 | R1. Cut sentences about the document itself: what a section will do, where a method is explained, where a photo came from. | A |
 | R2. Cut sentences that state the obvious or the expected. | A |
 | R3. State settled facts plainly. Drop defensive hedges and appeals to a protocol or to confirmation still pending. | A |
-| R4. No wording that blames the people running the work or makes the team, the site or partners look bad. | A |
+| R4. No wording that blames the people running the work or makes the team, the site or partners look bad. This includes the authors themselves: leave out how an example was picked when it sounds like cherry-picking, and frame a weakness with a positive cause as a strength ("detects fewer calls per hour because it also rejects distant, unclear calls"). | A |
 | R5. Expectations are what the author expected before the results. No numbers taken from the results, no "as expected" after a result the author never predicted in size. | A |
 | R6. State expectations in the present: "We expect", Spanish "Se espera que". | B |
 | R7. In Spanish, avoid making the document the actor ("Este informe analiza … Propone"). The impersonal "se" is the writer's fix that the user accepted (C). | B |
 | R8. Keep the small words a person would keep, and be slightly explicit when it reads more naturally. Only where the sentence otherwise sounds compressed. | A |
 | R9. Use the everyday word every reader knows, and avoid words that collide with labels in the document. | A |
 | R10. Give each thing one name, define it once, and name it by what the reader means (the site, not the equipment). | A |
-| R11. When a sentence depends on an earlier detail, restate the detail in a few words instead of pointing to a section. | B |
+| R11. When a sentence depends on an earlier detail, restate the detail in a few words instead of pointing to a section. Never expect the reader to remember a set named by its size ("the 2,340-recording set") or a term defined pages earlier ("the dawn peak"). | A |
 | R12. Define only what the intended reader may not know. Defining a familiar term talks down to the reader. | A |
-| R13. Every phrase needs one obvious meaning. Replace vague or internal wording with the specific thing. | A |
+| R13. Every phrase needs one obvious meaning. Replace vague or internal wording with the specific thing ("the species name is not accepted", not "the species is left open"; no project codes). | A |
 | R14. Drop qualifiers that imply a contrast the author did not mean. | A |
-| R15. Give concrete numbers and simple counts rather than abstract descriptions or ratios alone. | A |
+| R15. Give concrete numbers and simple counts rather than abstract descriptions or ratios alone. Plots show counts, not ratios only. Leave out raw numbers that do not serve the point. | A |
 | R16. Write ratios above 1 by choosing the reference group, and make the words match the number. | A |
 | R17. Statistics: name the test, say "not significant" with the p value, tie each p value to its comparison, and explain an unfamiliar method to the author in the reply. | A |
-| R18. Give the reason for a design step when the reader would wonder why. | A |
+| R18. Give the reason for a design step when the reader would wonder why: a chosen size or threshold, why a method helps, and why a stated limitation matters. | A |
 | R19. Leave out tangents this reader does not need, even true ones. | A |
 | R20. Claim only plans, numbers and actions the author has endorsed. Plans the author has made are welcome ("what is still missing"). | A |
 | R21. Do not defer material to another document ("left for a later report"). Say why it is not reported here. | B |
 | R22. Cite every factual claim, cite once at the end of the sentence, and use the plain citation form. | A |
 | R23. For a summary of findings, bullets rather than a table. Subfigure labels a) and b). When the user dislikes a heading style, offer options. | B |
-| R24. Show with a figure what the text struggles to explain, and make each figure carry as much as it can. | A |
+| R24. Show with a figure what the text struggles to explain, and make each figure carry as much as it can. Explanations belong in the paragraphs, not inside the figure, and a panel that repeats another panel goes. | A |
 | R25. Cut repetition and words that add nothing, and simplify what is hard to digest. | A |
+| R26. Write the finished work as if it were the only version. No run dates, reruns, version timelines or retired methods, and no leftover phrases that exist only because an earlier version differed ("in a single pass", "one recording per visit"). A fix deletes its own explanation: if fixing a flaw makes the text longer, the edit failed. One exception the user likes: a short line showing that an improvement made a component unnecessary. | A |
+| R27. Fix the source, not the symptom. When a sentence only patches a problem (a caveat about an outdated figure, data kept apart), fix the figure or the data so the sentence can go. | A |
+| R28. Every number comes from one final analysis, and totals match across text, tables and figures. | A |
+| R29. Never make the reader do arithmetic or bookkeeping. A sentence like "4 of 11 species … the remaining 3 of those species" reads like a math word problem: name the groups instead. | A |
+| R30. Give both ends of a change: "from 62 % to 71 %", and how long it took before. | A |
+| R31. Cut negations of ideas the reader would never assume ("and no recordings were deleted"), restatements of what a sentence already implies ("never extrapolated" after "lower sample coverage"), and parentheses that only add complexity. | A |
+| R32. A run-on sentence needs a separator. A period is the default. The user once suggested a semicolon where a comma joined two full clauses, so a semicolon is acceptable there. | B |
+| R33. When the user flags one case ("same here", "check if there are other cases like this"), fix every case of the pattern in the whole document. Before revising, reread the user's earlier comments so that wording they rejected does not come back. | A |
 
 ## Before and after
 
