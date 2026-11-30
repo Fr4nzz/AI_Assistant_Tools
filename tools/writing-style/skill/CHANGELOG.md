@@ -1,5 +1,14 @@
 # Changelog
 
+## v3
+
+Generalized about 100 later comments on the English report and the thesis into rules any document can use. The skill is renamed from `personal-writing-style` to `writing-style`. As before, every example is invented and makes the same point as the private original.
+
+- `references/comment-ledger.md`: new rules R26 to R33 (finished work as the only version, fix the source not the symptom, one final analysis behind every number, no reader bookkeeping, both ends of a change, negation leaks, run-on separators, whole-document class fixes). R4, R11, R13, R15, R18 and R24 were extended.
+- `SKILL.md`: four new standing preferences, plain names in chat replies, current-rule-only instruction files, and the class-fix rule under "Weigh the evidence".
+- `references/anti-slop-audit.md`: four new checks (version history, reader bookkeeping, negation leaks, self-damage).
+- `references/guides-and-ui-copy.md`: new, rules for how-to guides and UI text.
+
 ## v2
 
 Built from the user's bracketed comments on several versions of a report, checked against the chat that created v1.

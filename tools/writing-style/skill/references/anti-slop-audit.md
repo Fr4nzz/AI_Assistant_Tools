@@ -18,6 +18,10 @@ These came up repeatedly in the user's comments on agent-written reports. Check 
 - **Unexplained shorthand (R13).** "Comparable survey series", "different field times", "the cause". Name the specific thing.
 - **Qualifiers that invent a contrast (R14).** "On several continents", "long-term evidence". Ask what the qualifier implies about the cases it leaves out.
 - **Unreadable numbers (R16, R17).** Ratios below 1, "the intervals include 1", a pair of p values without their comparisons, "almost half" for 0.53.
+- **Version history (R26, R27).** Run dates, "rerun", "legacy", "previous rule", a caveat about an outdated figure, or a leftover such as "in a single pass" that only made sense against an older method. Delete it, and fix the figure or data when the sentence was patching a symptom.
+- **Bookkeeping for the reader (R11, R29, R30).** "4 of 11 species … the remaining 3", "the 2,340-recording set", a percentage without its starting value. Name the groups, restate what the set is, give both ends.
+- **Negation leaks (R31).** "And no recordings were deleted", "never extrapolated" after the sentence already said why. Delete.
+- **Self-damage (R4).** "Chosen where the older model names the wrong species", or a remark that undercuts the method without telling the reader anything they need. Delete it, or say what the example shows.
 - **Unendorsed claims (R20, R21).** A sample size the author never chose, an "improved model" with no plan behind it, "we are checking with the team" when nobody has asked, "left for a later report".
 
 ## Check what the sentence actually says
