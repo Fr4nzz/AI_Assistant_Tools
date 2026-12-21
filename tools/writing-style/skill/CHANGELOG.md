@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-21 — Deterministic prose gates, newcomer-reader test, and split-axis critics
+
+- Added stdlib-only deterministic scripts `scripts/prose_lint.py` (punctuation, internal codes, British spelling, readability and paragraph-opener flow report, ratchet baseline, `--mode chat`) and `scripts/source_diff.py` (numbers, units, signs, leading-dot decimals, citation keys, negations, and hedges).
+- Updated `SKILL.md` with the newcomer-reader test, an 8-step ordered manuscript workflow (Structure and Flow, Findings-to-Prose translation, mechanical gates, split-axis critics, 1:1 capped emulation, and paragraph-patch revisions), American English spelling, count + percentage together, `{...}` collaborator queries, and citation ledger verification.
+- Updated `references/critic-loop.md` with split-axis critics (Numbers/Fences vs. Standards/Reader Clarity), `Not required:` anti-bloat guard, anti-hedge pushback, strict `sol-loop` round budget, and 1:1 cap on emulated comments.
+- Updated Linux and PowerShell installers (`scripts/install-linux.sh`, `scripts/install.ps1`) to install `scripts/prose_lint.py` and `scripts/source_diff.py`.
+
+
 ## v3
 
 Generalized about 100 later comments on the English report and the thesis into rules any document can use. The skill is renamed from `personal-writing-style` to `writing-style`. As before, every example is invented and makes the same point as the private original.

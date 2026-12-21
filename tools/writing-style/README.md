@@ -2,7 +2,7 @@
 
 Installs the `writing-style` skill for Codex or Hermes Agent. The installer also accepts the old name, `personal-writing-style`, and removes the old copy.
 
-This skill captures one author's writing voice across manuscripts, reports, emails, documentation, and agent responses. Its core works on its own. Additional references provide scientific-writing guidance, correction-based voice evidence, a comment ledger of rules with evidence strength and before and after pairs, an anti-slop audit, rules for guides and UI text, a collaborative review workflow, and an independent-critic loop with an author-comment emulation mode. All examples in the references are invented and make the same point as the private originals.
+This skill captures one author's writing voice across manuscripts, reports, emails, documentation, and agent responses. Its core works on its own and pairs with two stdlib-only deterministic check scripts (`scripts/prose_lint.py` and `scripts/source_diff.py`). Additional references provide scientific-writing guidance, correction-based voice evidence, a comment ledger of rules with evidence strength and before and after pairs, an anti-slop audit, rules for guides and UI text, a collaborative review workflow, and a split-axis independent-critic loop with a 1:1 capped author-comment emulation mode. All examples in the references are invented and make the same point as the private originals.
 
 The repository's `humanizer` remains available as a separate generic skill. When both are active, the explicit preferences in `writing-style` take priority.
 

@@ -286,6 +286,19 @@ function Install-WritingStyle {
     Install-SkillReference 'writing-style' 'writing-style' $_
     Install-HermesSkillReference 'writing-style' 'writing-style' $_
   }
+  @(
+    'prose_lint.py',
+    'source_diff.py'
+  ) | ForEach-Object {
+    $dest = Join-Path $HOME ".codex\skills\writing-style\scripts\$_"
+    New-Item -ItemType Directory -Force -Path (Split-Path $dest) | Out-Null
+    Get-UrlFile "$RepoRawBase/tools/writing-style/skill/scripts/$_" $dest
+    if ($HermesSkills) {
+      $hDest = Join-Path $HermesSkills "writing-style\scripts\$_"
+      New-Item -ItemType Directory -Force -Path (Split-Path $hDest) | Out-Null
+      Get-UrlFile "$RepoRawBase/tools/writing-style/skill/scripts/$_" $hDest
+    }
+  }
   Write-Host 'Installed writing-style Codex skill.'
 }
 

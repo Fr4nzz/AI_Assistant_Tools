@@ -72,6 +72,27 @@ install_hermes_skill() {
   echo "Installed $name Hermes skill to $HERMES_SKILLS/$name"
 }
 
+install_skill_script() {
+  local name="$1"
+  local source="$2"
+  local script="$3"
+  mkdir -p "$CODEX_SKILLS/$name/scripts"
+  download "$REPO_RAW_BASE/tools/$source/skill/scripts/$script" "$CODEX_SKILLS/$name/scripts/$script"
+  chmod +x "$CODEX_SKILLS/$name/scripts/$script"
+}
+
+install_hermes_skill_script() {
+  if [ -z "$HERMES_SKILLS" ]; then
+    return 0
+  fi
+  local name="$1"
+  local source="$2"
+  local script="$3"
+  mkdir -p "$HERMES_SKILLS/$name/scripts"
+  download "$REPO_RAW_BASE/tools/$source/skill/scripts/$script" "$HERMES_SKILLS/$name/scripts/$script"
+  chmod +x "$HERMES_SKILLS/$name/scripts/$script"
+}
+
 install_hermes_skill_reference() {
   if [ -z "$HERMES_SKILLS" ]; then
     return 0
@@ -294,6 +315,11 @@ install_writing_style() {
   for ref in anti-slop-audit.md comment-ledger.md critic-loop.md evidence-ledger.md guides-and-ui-copy.md review-workflow.md scientific-writing.md voice-evidence.md; do
     install_skill_reference "writing-style" "writing-style" "$ref"
     install_hermes_skill_reference "writing-style" "writing-style" "$ref"
+  done
+  local script
+  for script in prose_lint.py source_diff.py; do
+    install_skill_script "writing-style" "writing-style" "$script"
+    install_hermes_skill_script "writing-style" "writing-style" "$script"
   done
   echo "Installed writing-style Codex skill."
 }
